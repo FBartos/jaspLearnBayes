@@ -230,13 +230,13 @@ context("Learn Bayes - Binomial Estimation")
   test_that("Models Beta plot matches", {
     plotName <- results[["results"]][["containerPlotsPosterior"]][["collection"]][["containerPlotsPosterior_plotsPosterior"]][["collection"]][["containerPlotsPosterior_plotsPosterior_Models Beta"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-    jaspTools::expect_equal_plots(testPlot, "models-beta-vol1-5", dir="LSbinomialestimation")
+    expect_equal_plots_fixed_labels(testPlot, "models-beta-vol1-5")
   })
 
   test_that("Models Point plot matches", {
     plotName <- results[["results"]][["containerPlotsPosterior"]][["collection"]][["containerPlotsPosterior_plotsPosterior"]][["collection"]][["containerPlotsPosterior_plotsPosterior_Models Point"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-    jaspTools::expect_equal_plots(testPlot, "models-point-vol1-6", dir="LSbinomialestimation")
+    expect_equal_plots_fixed_labels(testPlot, "models-point-vol1-6")
   })
 
   test_that("Models Beta plot matches", {
@@ -366,13 +366,13 @@ context("Learn Bayes - Binomial Estimation")
   test_that("Models Beta plot matches", {
     plotName <- results[["results"]][["containerPlotsPosterior"]][["collection"]][["containerPlotsPosterior_plotsPosterior"]][["collection"]][["containerPlotsPosterior_plotsPosterior_Models Beta"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-    jaspTools::expect_equal_plots(testPlot, "models-beta-vol2-4", dir="LSbinomialestimation")
+    expect_equal_plots_fixed_labels(testPlot, "models-beta-vol2-4")
   })
 
   test_that("Models Point plot matches", {
     plotName <- results[["results"]][["containerPlotsPosterior"]][["collection"]][["containerPlotsPosterior_plotsPosterior"]][["collection"]][["containerPlotsPosterior_plotsPosterior_Models Point"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-    jaspTools::expect_equal_plots(testPlot, "models-point-vol2-5", dir="LSbinomialestimation")
+    expect_equal_plots_fixed_labels(testPlot, "models-point-vol2-5")
   })
 
   test_that("Models Beta plot matches", {

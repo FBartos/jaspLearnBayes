@@ -305,7 +305,7 @@ context("Learn Bayes - Binomial Testing")
   test_that("Hypothesis Spike plot matches", {
     plotName <- results[["results"]][["containerBoth"]][["collection"]][["containerBoth_priorAndPosteriorDistributionPlot"]][["collection"]][["containerBoth_priorAndPosteriorDistributionPlot_plotsBoth_1"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-    jaspTools::expect_equal_plots(testPlot, "hypothesis-spike-vol1-1", dir="LSbinomialtesting")
+    expect_equal_plots_fixed_labels(testPlot, "hypothesis-spike-vol1-1")
   })
 
   test_that("Hypothesis Beta plot matches", {
@@ -478,7 +478,7 @@ context("Learn Bayes - Binomial Testing")
   test_that("Hypothesis Spike plot matches", {
     plotName <- results[["results"]][["containerBoth"]][["collection"]][["containerBoth_priorAndPosteriorDistributionPlot"]][["collection"]][["containerBoth_priorAndPosteriorDistributionPlot_plotsBoth_1"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-    jaspTools::expect_equal_plots(testPlot, "hypothesis-spike-vol2-1", dir="LSbinomialtesting")
+    expect_equal_plots_fixed_labels(testPlot, "hypothesis-spike-vol2-1")
   })
 
   test_that("Hypothesis Beta plot matches", {
@@ -651,7 +651,7 @@ context("Learn Bayes - Binomial Testing")
   test_that("Hypothesis Spike plot matches", {
     plotName <- results[["results"]][["containerBoth"]][["collection"]][["containerBoth_priorAndPosteriorDistributionPlot"]][["collection"]][["containerBoth_priorAndPosteriorDistributionPlot_plotsBoth_1"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-    jaspTools::expect_equal_plots(testPlot, "hypothesis-spike-vol3-1", dir="LSbinomialtesting")
+    expect_equal_plots_fixed_labels(testPlot, "hypothesis-spike-vol3-1")
   })
 
   test_that("Hypothesis Beta plot matches", {
@@ -824,7 +824,7 @@ context("Learn Bayes - Binomial Testing")
   test_that("Prior and Posterior plot matches", {
     plotName <- results[["results"]][["containerBoth"]][["collection"]][["containerBoth_priorAndPosteriorDistributionPlot"]][["collection"]][["containerBoth_priorAndPosteriorDistributionPlot_plotsBothPlot"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-    jaspTools::expect_equal_plots(testPlot, "prior-and-posterior-plot-0-vol4-1", dir="LSbinomialtesting")
+    expect_equal_plots_fixed_labels(testPlot, "prior-and-posterior-plot-0-vol4-1")
   })
 
   test_that("Posterior plot matches", {
@@ -991,7 +991,7 @@ context("Learn Bayes - Binomial Testing")
   test_that("Prior and Posterio matches", {
     plotName <- results[["results"]][["containerBoth"]][["collection"]][["containerBoth_priorAndPosteriorDistributionPlot"]][["collection"]][["containerBoth_priorAndPosteriorDistributionPlot_plotsBothPlot"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-    jaspTools::expect_equal_plots(testPlot, "prior-and-posterior-plot-0-vol5-1", dir="LSbinomialtesting")
+    expect_equal_plots_fixed_labels(testPlot, "prior-and-posterior-plot-0-vol5-1")
   })
 
   test_that("Posterior plot matches", {
@@ -1430,7 +1430,7 @@ context("Learn Bayes - Binomial Testing")
   test_that("Hypothesis 1 plot matches", {
     plotName <- results[["results"]][["containerBoth"]][["collection"]][["containerBoth_priorAndPosteriorDistributionPlot"]][["collection"]][["containerBoth_priorAndPosteriorDistributionPlot_plotsBoth_1"]][["data"]]
     testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-    jaspTools::expect_equal_plots(testPlot, "hypothesis-1-spike-1", dir="LSbinomialtesting")
+    expect_equal_plots_fixed_labels(testPlot, "hypothesis-1-spike-1")
   })
 
   test_that("Posterior plot matches", {

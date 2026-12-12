@@ -62,7 +62,7 @@ test_that("Estimates plot matches", {
 test_that("Icon plot matches", {
   plotName <- results[["results"]][["plots"]][["collection"]][["plots_iconPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-  jaspTools::expect_equal_plots(testPlot, "icon-plot", dir="LSbinaryclassification")
+  expect_equal_plots_fixed_labels(testPlot, "icon-plot")
 })
 
 test_that("Probability positive plot matches", {
@@ -80,7 +80,7 @@ test_that("Receiving Operating Characteristic Curve plot matches", {
 test_that("Signal detection plot matches", {
   plotName <- results[["results"]][["plots"]][["collection"]][["plots_signalDetectionPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-  jaspTools::expect_equal_plots(testPlot, "signal-detection", dir="LSbinaryclassification")
+  expect_equal_plots_fixed_labels(testPlot, "signal-detection")
 })
 
 test_that("Test characteristics plot matches", {
@@ -207,7 +207,7 @@ test_that("Receiving Operating Characteristic Curve plot matches", {
 test_that("Signal detection plot matches", {
   plotName <- results[["results"]][["plots"]][["collection"]][["plots_signalDetectionPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
-  jaspTools::expect_equal_plots(testPlot, "signal-detection-data", dir="LSbinaryclassification")
+  expect_equal_plots_fixed_labels(testPlot, "signal-detection-data")
 })
 
 test_that("Test characteristics plot matches", {
